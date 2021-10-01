@@ -1,7 +1,5 @@
 Welcome to the proyectoDemo wiki!
 
-Welcome to the Clase_2 wiki!
-
 Hola profe Alejandra Zuleta en este repositorio se encuentran algunas actividades que he realizado de un curso de programación que he venido mirando en mi tiempo libre. De igual manera dejo aquí la consulta realizada sobre la web 4.0.
 
 Web4.0  
